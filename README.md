@@ -2,11 +2,11 @@
 My personal blog([About Me])(https://github.com/cufezhusy/szhu.github.io/issues/2)
 
 ## 最近更新
+- [换了claude开发](https://github.com/cufezhusy/cufezhusy.github.io/issues/32)--2026-12-13
 - [新的游戏界面](https://github.com/cufezhusy/cufezhusy.github.io/issues/31)--2026-11-22
 - [这周开始用AI做的项目](https://github.com/cufezhusy/cufezhusy.github.io/issues/30)--2026-11-14
 - [本来想在周五再抖个机灵](https://github.com/cufezhusy/cufezhusy.github.io/issues/29)--2026-10-31
 - [秋天来了，让人想起1873年](https://github.com/cufezhusy/cufezhusy.github.io/issues/28)--2026-10-25
-- [AI 时代，终于可以把那些不靠谱的想法也实现了](https://github.com/cufezhusy/cufezhusy.github.io/issues/27)--2026-10-25
 ## FM
 - [FM24 Journey Man: From forest green to USL Dunkerque](https://github.com/cufezhusy/cufezhusy.github.io/issues/12)--2024-11-02
 ## My life
